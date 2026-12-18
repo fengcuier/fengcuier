@@ -1,8 +1,6 @@
 ## Hi there 👋
 
-<!--
-**fengcuier/fengcuier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+! [hi](https://cdn.discordapp.com/attachments/1576448305892958408/1583353950004842506/IMG_2985.png?ex=6b2614c6&is=6b24c346&hm=ed77216df24e97a3b342d7c6013bc06947917fbf0bd7b269917756b5e21a68c6&)
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
